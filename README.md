@@ -2,7 +2,7 @@
 
 Apps, firmware, 3D files and manuals for products from [daogu.ca](https://www.daogu.ca).
 
-**Files are on the [Releases page](https://github.com/heyzzk/daogu-downloads/releases)**, with one entry per product.
+**Files are on the [Releases page](https://github.com/heyzzk/daogu-release/releases)**, with one entry per product.
 
 | Product | Links |
 |---|---|
@@ -16,7 +16,7 @@ Questions? Contact us through [daogu.ca](https://www.daogu.ca).
 
 Applications, micrologiciels, fichiers 3D et modes d’emploi des produits de [daogu.ca](https://www.daogu.ca).
 
-**Les fichiers se trouvent sur la [page des versions (Releases)](https://github.com/heyzzk/daogu-downloads/releases)**, avec une entrée par produit.
+**Les fichiers se trouvent sur la [page des versions (Releases)](https://github.com/heyzzk/daogu-release/releases)**, avec une entrée par produit.
 
 | Produit | Liens |
 |---|---|
